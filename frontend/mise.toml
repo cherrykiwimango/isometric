@@ -1,8 +1,0 @@
-[tools]
-node = "25.9.0"
-
-[tasks.install]
-run = "npm install"
-
-[tasks.dev]
-run = "npm run dev"
